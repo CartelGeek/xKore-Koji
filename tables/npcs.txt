@@ -1,0 +1,1523 @@
+morocc 156 97 Kafra Employee
+morocc 159 107 Smile Assistance
+morocc 161 97 Eden Teleport Officer
+morocc 153 86 Rumin
+morocc 151 86 Old Scholar
+morocc 157 94 ÀüÁ÷¾Ë¸²ÀÌ °¡¿ì¶ó
+morocc 171 103 Collectible Merchant
+morocc 168 107 Storage Keeper
+morocc 170 84 High Potion Seller
+prontera 114 77 Dolangmal
+prontera 124 76 Eden Teleport Officer
+prontera 123 83 Maroll Battle Recruiter
+prontera 141 97 Kind Lady
+geffen 117 37 Zonda Voting Staff
+geffen 132 38 Bard
+geffen 122 37 Kafra Voting Staff
+geffen 119 48 Fountain
+geffen 120 39 ÀüÁ÷¾Ë¸²ÀÌ ¹Ð¶ó
+geffen 117 66 Zonda Staff
+geffen 118 62 Guide
+geffen 120 62 Kafra Employee
+geffen 124 61 ÀüÁ÷¾Ë¸²ÀÌ ¹Ù´Ò¶ó
+geffen 122 62 Valkyrie
+geffen 122 77 Nia
+geffen 119 107 Smile Assistance
+gef_tower 55 142 Bulletin Board
+gef_tower 48 140 Tired Man
+morocc 154 38 Guide
+morocc 164 39 Cash Item Guide
+morocc 154 55 Jewel Merchant
+morocc 156 46 ÀüÁ÷¾Ë¸²ÀÌ ÇÇ¿À´Ï
+morocc 146 55 Event Representative
+morocc 166 54 Jewel Merchant
+morocc 156 70 Back Alley Girl
+morocc 156 76 Meat Merchant
+prontera 116 72 ÀüÁ÷¾Ë¸²ÀÌ Ä®¶ó
+prontera 123 102 Merchant
+prontera 143 87 Kafra Staff
+prontera 145 87 Zonda Staff
+prontera 146 89 Kafra Employee
+prontera 146 87 Storage Keeper
+prontera 150 89 ÀüÁ÷¾Ë¸²ÀÌ ·ÎÁî
+geffen 111 48 Stacey
+geffen 100 55 Riding Creature Master
+geffen 90 67 Promotional staff
+geffen 63 70 Tetsu
+geffen 67 87 Ipore
+geffen_in 74 144 Merchant
+geffen_in 77 167 Tool Merchant
+geffen_in 77 173 Magic Merchant
+geffen_in 78 169 High Potion Seller
+geffen_in 77 175 Wrapping Employee
+geffen 103 55 Madogear Manager
+geffen 109 61 dolangmal
+geffen 129 49 Elemental Point Stone Merchant
+geffen 142 57 Messenger
+geffen 173 88 Merchant
+geffen 196 111 Cooking Merchant
+geffen 181 114 Aure Dupon
+geffen 203 116 Guide
+geffen 203 123 Kafra Employee
+mjolnir_06 275 50 #mj06_find_2
+mjolnir_06 371 78 #mj06_find_3
+mjolnir_07 26 78 #mj07_find_5
+mjolnir_07 375 233 #mj07_find_4
+mjolnir_07 214 373 #mj07_find_2
+geffen 109 66 Maroll Battle Recruiter
+geffen 132 66 Eden Teleport Officer
+geffen 178 72 Akkie
+geffen 201 125 Storage Keeper
+morocc 145 82 Maroll Battle Recruiter
+moc_para01 35 23 Kafra Staff
+moc_para01 31 14 #suprise_nbthfc
+moc_para01 29 35 Eden Logistics Manager
+moc_para01 27 35 Secretary Lime Evenor
+moc_para01 39 22 Cookie Cat
+moc_para01 44 19 Cat Hand Agent
+moc_para01 44 17 Market Merchant
+moc_para01 44 22 Storekeeper
+moc_para01 41 22 Cookie Kafra
+moc_para01 45 34 #fgt_re12c
+moc_para01 20 35 Assistant Clerk Neede
+moc_para01 25 35 Instructor Boya of Eden
+moc_para01 23 35 Instructor Ur
+moc_para01 18 35 Earnest Sogil
+moc_para01 44 35 Rumin
+moc_para01 17 37 Novice Vending Machine
+moc_para01 34 38 1~39 Request Bulletin Board
+moc_para01 36 38 40~69 Request Bulletin Board
+moc_para01 38 38 70~99 Request Bulletin Board
+moc_para01 40 38 100~110 Request Bulletin Board
+moc_para01 42 38 120~140 Request Bulletin Board
+moc_para01 35 15 Dimension Portal
+morocc 152 110 Bulletin Board
+morocc 155 109 #brick_or
+izlu2dun 104 91 Bulletin Board
+iz_dun01 121 158 Member Ernest
+iz_dun02 228 229 Member Kusekili
+iz_dun02 231 230 Member Nonda Ankana
+iz_dun02 229 231 Leader Maxim
+iz_dun04 43 46 Callandiva
+iz_dun04 130 234 Entrance Gate Keeper
+moc_para01 173 120 Goods Cabinet
+moc_para01 34 178 Tutorial Instructor
+moc_para01 112 79 Weapons Expert BK
+moc_para01 112 96 Administrator Mihael
+moc_para01 111 83 Blacksmith Thorn
+moc_para01 112 90 Administrator Harmony
+moc_para01 110 97 Manager Emily
+moc_para01 112 76 Eden Group Jeweler
+mjolnir_06 28 332 #mj06_find_1
+geffen 115 66 Kafra Staff
+geffen 40 113 Petite Boy
+geffen 36 123 Guide
+geffen 43 123 Magician Guild Guide
+gef_fild06 279 105 #tr120014
+geffen 129 46 Alchemist Mingmin
+geffen 91 36 Rogue Guild Agent
+gef_fild07 90 208 #Magician Guild Guide
+gef_fild07 89 208 Magician Guild Guide
+moc_para01 39 19 Messenger
+moc_para01 16 33 Champion Hunt Quest
+moc_para01 16 22 Old Adventurer
+prontera 148 49 Bulletin Board
+prontera 155 49 Karian
+prontera 155 48 #prtjm4
+prontera 148 34 Storage Keeper
+prontera 151 29 Kafra Employee
+prontera 155 46 #prtjm3
+prontera 155 44 #prtjm2
+izlude 115 103 Thoughtful Archer
+izlude 172 73 Scamp
+izlude 179 75 Free Airship
+izlude 202 75 Check-in Serviceroid
+airplane_01 239 62 boom1#airplane
+airplane_01 234 65 boom9#airplane
+airplane_01 246 54 Airship Captain
+airplane_01 244 55 boom2#airplane
+airplane_01 245 59 boom4#airplane
+airplane_01 252 63 boom8#airplane
+airplane_01 250 58 Guide Serviceroid
+airplane_01 243 74 Boarding Serviceroid
+airplane_01 239 50 boom3#airplane
+airplane_01 249 50 boom0#airplane
+ra_fild12 285 208 Apprentice priest
+ra_fild12 45 230 Airship Guide
+rachel 268 120 Rachel Guard
+rachel 247 120 Farmer Cheddar
+rachel 219 134 Rumin
+rachel 218 134 #fgt_re10
+rachel 197 137 Bard
+rachel 192 138 Leonard
+rachel 187 119 Merchant
+rachel 152 131 Sakjul
+rachel 149 138 Maroll Battle Recruiter
+rachel 142 136 #em_end
+rachel 138 146 Rachel Guide
+rachel 118 139 Zonda Staff
+rachel 116 139 Kafra Staff
+rachel 109 138 Zonda Employee
+rachel 125 144 Eden Teleport Officer
+rachel 124 132 Citizen
+rachel 106 134 Madogear Manager
+rachel 123 145 Storage Keeper
+veins 205 101 ÀüÁ÷¾Ë¸²ÀÌ#ve01
+veins 220 109 Eden Teleport Officer
+veins 208 128 Zonda Employee
+veins 221 120 Young Town Native
+veins 205 130 Storage Keeper
+veins 202 128 Elemental Point Stone Merchant
+veins 196 133 Kafra Staff
+veins 198 133 Zonda Staff
+veins 227 127 Ivory
+veins 235 126 Old Villager
+veins 253 133 Kid
+veins 189 101 Veins Guide
+veins 183 91 Young Farmer Minae
+veins 161 63 Old Man
+veins 148 41 Towner
+veins 162 34 Towner
+veins 157 29 Veins Vigilante
+veins 191 134 Old Man
+veins 166 91 Towner
+ve_fild07 235 42 Silk Sand Camel
+veins 223 165 Kid
+ve_in 243 303 Tool Merchant
+ve_in 246 303 Young Merchant
+ve_in 253 304 Fruit Merchant
+ve_in 244 313 Cooking Merchant
+ve_in 252 313 Magic Merchant
+veins 232 169 Old Lady
+ve_fild07 33 113 #tr120089
+ve_fild07 109 145 Acher
+ve_fild07 125 128 Boat
+ve_fild07 128 130 Secret Agent
+ve_fild07 131 132 = Attention =
+ve_fild07 129 132 Karian
+veins 263 153 Towner
+veins 270 164 Old Man
+veins 291 205 Kid
+veins 291 215 Vigilante
+veins 291 259 Old Man
+veins 248 301 Kid
+veins 218 323 Towner
+veins 210 345 Veins Guide
+ve_fild04 288 279 #tr120088
+ve_fild03 351 219 #ve_find_1
+ve_fild03 152 134 #ve_01
+ve_fild03 223 51 #ve_find_2
+ve_fild03 256 228 #ve_02
+ve_fild03 85 189 #ve_03
+ve_fild03 197 242 #tr120087
+ve_fild03 282 268 #ve_04
+iz_int 18 30 #intro03_start
+iz_int 51 30 intro_evt02
+iz_int 56 32 Injured Passenger
+int_land 78 103 Captain
+int_land 73 100 Rumin
+int_land 58 69 Sailor
+izlude 182 218 Odgnalam
+izlude 194 209 #c_fgtg02
+izlude 180 213 Amateur Swordsman
+izlude 161 199 #c_fgtg01
+izlude 160 186 Butcher
+izlude 146 205 New Adventurer
+izlude 143 205 Chatty Adventurer
+izlude 132 207 Instructor Pontis
+izlude 140 260 Instructor Argos
+iz_ac01 103 32 Instructor
+iz_ac01 88 42 Shorty
+iz_ac01 105 40 Lime Evenor
+iz_ac01 102 44 Sprakki
+iz_ac01 97 49 Kastenya
+iz_ac01 99 53 Leno
+iz_ac01 96 54 Rumin
+izlude 120 207 Guide
+izlude 122 207 Criatura Academy Employee Hoon
+izlude 115 181 Clerk
+izlude 127 175 Hypnotist
+izlude 102 171 Promotional staff
+izlude 128 158 Vendor from Milk Ranch
+izlude 128 148 Kafra Employee
+izlude 119 121 Cuskoal
+izlude 133 113 Guide
+izlude 122 105 Channel Gate
+izlude 85 103 Dega
+izlude 71 92 Bonne
+izlude 45 94 Bulletin Board
+prt_fild08 338 217 Resting Adventurer
+prt_fild08 317 230 Rumin
+prt_fild08 320 230 Ur
+prt_fild08 315 229 Leno
+prt_fild08 179 358 Breno
+prt_fild08 182 359 Red-Haired Swordsman
+prontera 155 40 #jmprt1
+prontera 163 53 Promotional Staff
+prontera 165 75 Messenger
+prontera 147 125 Zonda Voting Staff
+prontera 137 125 Cash Item Guide
+prontera 106 116 Merideth
+prontera 90 115 hT3NCw
+prontera 78 150 Dairen
+prontera 58 182 Flower Girl
+prontera 29 200 Guide
+prontera 29 207 Kafra Employee
+prt_fild05 359 213 Mage Master Instructor
+prt_fild05 353 221 Paul
+prt_fild05 351 220 Ann
+prt_fild05 338 227 Dust Mark
+prt_fild05 285 378 Mage Master Instructor
+mjolnir_09 306 36 #mj09_find_4
+mjolnir_09 369 279 #mj09_find_5
+mjolnir_10 272 20 #mj10_find_3
+izlude 131 148 Eden Teleport Officer
+prt_fild08 316 232 Chou
+prontera 73 140 Milk Merchant
+izlude 122 149 Valkyrie
+izlude 124 165 Fruit Gardener
+izlude 125 175 Smile Helper
+izlude 129 175 Guide
+prt_fild08 256 150 Leno
+izlude 138 163 Point Seller
+payon 157 54 An Old Woman
+payon 160 67 Guide
+payon 161 54 Exotic Merchant
+payon 161 50 Strong Looking Man
+payon 161 58 ÀüÁ÷¾Ë¸²ÀÌ Ä­³ª
+payon 173 77 Anxious Middle-Aged Man
+payon 173 82 Young Man
+payon 181 104 Kafra Employee
+payon 180 101 ÀüÁ÷¾Ë¸²ÀÌ ´Þ¸®¾Æ
+payon 166 102 Riding Creature Master
+payon 180 106 Storage Keeper
+payon 178 108 Bulletin Board
+payon 186 104 Smile Assistance
+payon 178 104 Zonda Staff
+payon 176 104 Kafra Staff
+payon 189 105 Maroll Battle Recruiter
+payon 166 106 Madogear Manager
+payon 192 109 Grandpa
+payon 189 109 Well
+payon 177 111 Eden Teleport Officer
+payon 190 112 Leno
+payon 163 96 Wrapping Employee
+pay_fild01 339 349 Archer Lee
+pay_fild01 328 351 Lazy Dongdong
+payon 139 68 A dreary man
+moc_para01 32 179 Tutorial Goal
+rachel 127 117 Little Kid
+rachel 115 125 ÀüÁ÷¾Ë¸²ÀÌ#ra01
+rachel 128 144 Cash Item Guide
+rachel 121 126 dolangmal
+rachel 106 130 Riding Creature Master
+malangdo 219 86 Kong
+malangdo 213 89 Red Flame Compass
+izlude 136 160 Fish Tails?
+izlude 125 148 Storage Keeper
+izlude 128 145 ÀüÁ÷¾Ë¸²ÀÌ Æ«¸³
+geffen 137 54 Event Representative
+comodo 204 153 Storage Keeper
+comodo 210 148 Bulletin Board
+comodo 218 136 Xico
+comodo 226 124 Beycorné
+comodo 192 119 Kayaking Expert
+comodo 232 87 Won
+comodo 230 124 Billie Popcornish
+comodo 262 126 Kerlin
+comodo 264 123 Palquia
+comodo 265 126 hidden#popc
+comodo 273 137 Traveler
+comodo 202 151 Eden Teleport Officer
+comodo 215 155 Valerie
+comodo 225 164 Cooking Merchant
+comodo 228 159 Hair Band Girl
+comodo 236 164 Hat Girl
+moc_para01 170 120 Goods Cabinet
+moc_para01 28 167 Memorial Dungeon Expert
+yuno 153 47 Yuno Guide
+yuno 157 87 A Citizen of Juno
+yuno 161 90 Professor Zeland
+yuno 153 113 Bulletin Board
+yuno 165 122 Dolangmal
+yuno 152 181 ÀüÁ÷¾Ë¸²ÀÌ#yuno01
+yuno 146 168 Karian
+yuno 152 187 Kafra Employee
+yuno 149 187 Storage Keeper
+yuno 163 187 Magic Merchant
+yuno 167 187 Madogear Manager
+yuno 145 184 Zonda Staff
+yuno 153 191 Zonda Voting Staff
+yuno 144 189 Eden Teleport Officer
+yuno 162 191 Kafra Voting Staff
+yuno 143 184 Kafra Staff
+yuno 164 200 Noyee
+veins 182 130 Craven
+morocc 148 109 #rope_or
+morocc 146 103 Tool Merchant
+prontera 155 42 #prtjm1
+prontera 160 29 Guide
+geffen 124 65 Bulletin Board
+geffen 128 68 Storage Keeper
+aldebaran 170 104 Dolangmal
+aldebaran 165 107 Cooking Merchant
+aldebaran 152 97 Neuschwanstein
+aldebaran 145 102 Kafra Voting Staff
+aldebaran 149 97 Hohenschwangau
+aldebaran 138 102 Zonda Voting Staff
+aldebaran 146 106 Bulletin Board
+aldebaran 146 109 Maroll Battle Recruiter
+aldebaran 143 119 Kafra Employee
+aldebaran 133 109 Riding Creature Master
+aldebaran 133 114 Elemental Point Stone Merchant
+aldebaran 133 112 Madogear Manager
+yuno 143 170 Manager Click Kim
+yuno 150 228 Juno Soldier
+yuno 165 228 Juno Soldier
+yuno 150 283 Juno Soldier
+yuno 165 283 Juno Soldier
+yuno_in02 88 164 Metheus Sylphe
+yuno 157 205 Juno Artisan
+yuno_in02 93 207 Book of Ymir
+valkyrie 44 33 Teleporter
+valkyrie 44 39 Lord Knight
+valkyrie 53 39 Paladin
+valkyrie 44 50 Mastersmith
+valkyrie 48 86 Valkyrie
+moc_ruins 143 43 Assassin Boy
+moc_ruins 159 53 Guide
+morocc 37 287 Volunteer-Morroc
+morocc 54 251 Young Man
+morocc 57 196 HR Coordinator
+morocc 54 190 Reward Coordinator
+morocc 88 133 Volunteer-Morroc
+morocc 132 111 Little Girl
+morocc 128 81 #fgt_re03
+morocc 140 90 Merchant
+morocc 143 101 Wrapping Employee
+prt_fild08 231 232 Chou
+prt_fild08 260 150 Prontera Soldier
+prt_fild08 69 233 Suspicious Document
+morocc 162 109 #wood_or
+morocc 155 112 Brick Recipient
+morocc 148 112 Rope Recipient
+morocc 161 117 HR Supervisor
+morocc 152 167 Stair
+morocc 151 241 Tool Merchant
+morocc 153 241 Wrapping Employee
+morocc 155 257 Kafra Staff
+morocc 149 245 High Potion Seller
+morocc 143 249 Disaster Victim
+morocc 157 257 Zonda Staff
+morocc 160 258 Kafra Employee
+morocc 162 258 Sheep
+morocc 168 261 Storage Keeper
+morocc 168 265 Notice
+moc_ruins 109 138 Diamond Young Man
+moc_ruins 90 149 Merchant
+moc_ruins 86 149 #ForeignMerchant1
+moc_ruins 91 150 Part Timer
+moc_ruins 82 157 Valkyrie
+moc_ruins 75 162 Maroll Battle Recruiter
+moc_ruins 77 167 Foreign Merchant
+moc_ruins 70 164 Guide
+moc_ruins 68 164 Eden Teleport Officer
+moc_ruins 75 171 Suspicious Man
+moc_ruins 64 164 Storage Keeper
+moc_ruins 59 157 Kafra Employee
+moc_ruins 61 164 Bulletin Board
+moc_pryd01 176 21 #ThiefGuildlocationinfo
+moc_pryd01 176 23 Old Bulletin Board
+moc_prydb1 103 54 Suspicious Cat
+moc_prydb1 154 128 Alcouskou
+moc_prydb1 42 120 Kaizel
+moc_prydb1 48 130 Rumin
+moc_prydb1 39 129 Thief Guide
+moc_prydb1 42 133 Thief Guide
+moc_prydb1 38 124 Novice Vending Machine
+moc_prydb1 46 132 Odd Jobs Board
+morocc 176 101 Continental Guards Administrator
+alberta 119 70 Kafra Voting Staff
+alberta 114 70 Zonda Voting Staff
+payon 177 131 Taming Merchant
+payon 173 141 Ripped Cabus
+payon 164 157 Cash Item Guide
+payon 166 165 Scarlet Palace
+payon 166 173 Sacred Palace
+payon 175 226 Kafra Employee
+payon 178 226 Storage Keeper
+payon 164 229 Payon Elder Saniul
+payon 167 229 Payon Elder Jagyeom
+payon 134 211 Young Man
+payon 101 190 #paypuzz1
+payon 79 171 Friar
+prontera 165 60 Apprentice Craftsman
+prontera 164 125 Kafra Voting Staff
+prontera 149 178 Valkyrie
+prontera 138 183 Clan Helper
+prontera 150 191 Storage Keeper
+prontera 149 202 YuNa
+prontera 125 208 Peco Peco Remover
+prt_in 117 79 Toy Merchant
+prt_in 126 76 Tool Merchant
+prt_in 129 68 High Potion Seller
+prt_in 125 78 Wrapping Employee
+prontera 146 232 Hypnotist
+prontera 130 213 Riding Creature Master
+prontera 143 203 Fadhgridh
+prontera 146 194 Swanhild
+prontera 160 133 YuPi
+prt_fild08 223 228 Maurice's Herb
+prt_fild08 225 230 Kid
+yuno 171 187 Riding Creature Master
+prt_fild08 229 231 Rumin
+payon 180 57 Leno
+payon 181 57 #fgt_re02
+payon 214 79 Talpiz
+payon 221 85 Guide
+pay_fild08 153 83 Lady Harvesting Herbs
+payon 191 66 Wise Bull Horns
+payon 182 57 Rumin
+payon 157 96 High Potion Seller
+payon_in01 5 49 Tool Merchant
+payon_in01 12 53 High Potion Seller
+payon_in01 12 47 Wrapping Employee
+payon 159 96 Tool Merchant
+payon 182 132 Grout'he Tuccok
+payon 159 129 Wooden Floor
+payon 206 119 Cooking Merchant
+payon 198 111 Young Scholar
+payon 199 117 Messenger
+payon 203 113 Wandering Monk
+payon 200 134 Merchant
+payon 209 127 Servant
+payon 210 110 Drunkard
+payon 181 172 Bard
+payon 169 172 Valkyrie
+payon 166 177 Bright Arbor
+pay_gld 208 268 Bamboo Grove Hill
+pay_gld 199 268 Bamboo Grove Hill
+pay_gld 190 277 Bamboo Grove Hill
+pay_gld 187 294 Bamboo Grove Hill
+pay_gld 125 236 Bright Arbor
+pay_gld 110 233 Bright Arbor
+pay_gld 116 233 Bright Arbor
+moc_fild13 32 171 Continental Guard
+prontera 121 106 Energetic Lady
+prontera 154 187 Guide
+prt_in 131 66 Elemental Point Stone Merchant
+prt_in 128 79 Unknown Machine
+prontera 35 212 Storage Keeper
+payon 217 94 Worried Lady
+payon 215 102 Moohyun
+payon 200 106 dolangmal
+payon 236 199 Leablem
+payon 245 295 Ari
+payon 233 324 Guide
+pay_arche 79 31 Bulletin Board
+pay_arche 86 33 Guide
+pay_arche 80 89 Archer Park
+pay_arche 55 119 Storage Keeper
+pay_arche 55 123 Kafra Employee
+pay_dun00 31 166 Dimension Portal
+pay_dun00 155 174 Leno
+pay_arche 39 134 Bulletin Board
+pay_arche 38 134 Guard
+pay_fild07 269 164 Bear's Footskin?
+payon 166 161 Bamboo Grove Hill
+payon 166 169 Holy Shadow Palace
+payon 158 182 Kafra Voting Staff
+payon 82 109 Pile of Stone
+payon 91 77 Bag Seller
+payon 103 63 Jason
+izlude 140 186 Kylick
+izlude 173 210 Black Shadow
+izlude 178 213 Rumin
+izlu2dun 106 58 Kafra Employee
+izlu2dun 109 59 Storage Keeper
+izlu2dun 105 68 College Student Helden
+izlu2dun 108 27 Sailor
+mjolnir_07 321 127 #tr120038
+mjolnir_07 372 355 #mj07_find_3
+mjolnir_07 157 25 #mj07_find_6
+aldebaran 138 122 Zonda Staff
+aldebaran 136 122 Kafra Staff
+aldebaran 146 122 Storage Keeper
+valkyrie 44 47 High Wizard
+valkyrie 53 58 Stalker
+valkyrie 53 47 Scholar
+valkyrie 44 55 Sniper
+valkyrie 44 58 Assassin Cross
+valkyrie 53 50 Biochemist
+valkyrie 53 54 Minstrel
+mjolnir_07 26 373 #mj07_find_1
+gef_fild05 80 149 Myu
+geffen 129 57 skzQCw
+geffen 135 64 Phantasmagorika Spokesperson
+ra_fild12 296 200 Airport Guard
+moc_para01 38 175 mHLZCw
+prontera 121 77 Phantasmagorika Spokesperson
+aldebaran 143 136 Bell Keeper
+aldebaran 127 138 Promotional Staff
+aldebaran 132 184 Girl
+aldebaran 117 181 Phracon Guy
+aldebaran 121 231 Alchemy Guy
+aldebaran 135 243 Guide Soldier
+yuno_fild01 196 154 Checkpoint Guard
+yuno_fild01 189 154 Kiel Hyre Academy Student
+yuno_fild01 193 158 Checkpoint Manager Cesare
+yuno_fild01 184 308 Schwartzwald Guard
+aldebaran 136 135 Smile Assistance
+yuno_fild07 254 176 Buddy
+morocc 162 112 Wood Recipient
+malangdo 214 95 wkrQCw
+malangdo 214 106 wErQCw
+malangdo 217 109 Crack
+malangdo 209 111 K0zQCw
+malangdo 207 111 0EzQCw
+malangdo 205 116 Very Suspicious Dealer
+malangdo 203 116 Suspicious Dealer
+malangdo 197 120 A Foolish Cat
+malangdo 196 120 #ml1
+malangdo 184 139 Storekeeper
+malangdo 182 140 Storekeeper
+malangdo 181 143 Storage Keeper
+malangdo 178 145 Suspicious Sand Pile
+malangdo 175 145 Can Agency Guard
+malangdo 165 133 FUvQCw
+malangdo 173 145 Stinky Merchant
+malangdo 165 131 FEvQCw
+malangdo 154 136 Open Signboard
+malangdo 162 146 Wandering Merchant
+malangdo 150 135 Roving Merchant
+malangdo 153 146 Forest Compass
+malangdo 152 143 Suspicious Sand Pile
+malangdo 146 129 wErQCw
+malangdo 138 140 E0zQCw
+malangdo 134 150 Crack
+malangdo 124 152 Mysterious Candy Shop
+malangdo 140 165 y0rQCw
+malangdo 141 155 WkzQCw
+malangdo 141 158 hUzQCw
+malangdo 133 170 /ErQCw
+malangdo 141 178 #Darkweed_malqook06
+malangdo 139 152 Z0zQCw
+malangdo 129 146 Crime Prevention Staff
+malangdo 119 154 N2XDCQ
+malangdo 118 156 OmXDCQ
+lasa_sea 32 146 hEvQCw
+lasa_sea 35 145 RUzQCw
+lasa_sea 30 142 #19_ph01
+malangdo 199 150 EUzQCw
+malangdo 125 147 Patrol Leader
+malangdo 133 134 Strange Pile of Sand
+malangdo 116 159 QGXDCQ
+malangdo 117 157 PWXDCQ
+malangdo 120 152 NGXDCQ
+malangdo 120 140 Sign
+moc_para01 40 20 skzQCw
+prt_mk 162 153 Kafra Employee
+prt_mk 153 162 Eden Teleport Officer
+prt_mk 161 171 Bazaar Guide
+rachel 216 134 Leno
+izlude 131 116 Bulletin Board
+morocc 143 63 Ragged Man
+morocc 168 87 skzQCw
+cmd_fild07 136 134 Kafra Employee
+in_rogue 366 46 Rogue Investigator
+in_rogue 376 23 Mr. Smith
+in_rogue 369 120 Valkyrja's Whisper
+in_rogue 363 122 Rogue Guildsman
+in_rogue 359 116 Marybell
+in_rogue 379 101 Scary Man
+in_rogue 376 104 Valerie
+in_rogue 376 100 Male Guildsman
+in_rogue 379 99 Female Guildsman
+in_rogue 368 116 Valkyrja
+prontera 216 70 Strife
+prontera 223 82 #prt_key-1
+prontera 275 86 Young man
+s_atelier 17 110 Part-timer
+s_atelier 29 119 Employee Max
+s_atelier 65 123 Manager
+prontera 277 197 Storage Keeper
+prontera 282 200 Kafra Employee
+prontera 282 208 Guide
+alberta 124 67 Eden Teleport Officer
+alberta 151 78 Bebete
+alberta 165 83 Cranky Looking Senior
+alberta 214 77 Captain Janssen
+alberta 245 91 Turtle Island Scholar
+alberta 232 106 Gershaun
+alberta 247 119 Sailor
+alberta 246 99 Voyage log
+alberta 210 120 Knight Thibault
+alberta 198 129 Valerie
+alberta 196 133 Bard
+alberta 184 143 Guide
+alberta 177 139 Leno
+alberta 131 139 Drunken Old Man
+alberta 127 143 Belder
+alberta 118 157 Bullet Bag Merchant Kenny
+alberta 93 174 Grandma Alma
+alberta_in 32 142 Inn Employee
+alberta_in 29 140 Boys Cap of Granpa
+alberta_in 23 104 Grandpa Turtle
+alberta_in 18 102 Letter
+alberta_in 22 146 PVP Narrator
+alberta_in 26 146 Gate Keeper
+alberta 43 244 Tourist
+alberta 35 239 Zonda Staff
+alberta 35 241 Notice
+alberta 29 238 Storage Keeper
+alberta 33 239 Kafra Staff
+alberta 62 156 Sonya
+alberta 33 141 Roving Hair Dresser
+alberta 45 106 Little Boy
+alberta 58 80 Shakir
+alberta 30 65 Akaki
+alberta 43 49 Poor-looking Merchant
+alberta 53 39 Steiner
+alberta 97 51 Fabian
+alberta 105 52 Elemental Point Stone Merchant
+alberta 120 53 Stylish Merchant
+alberta 113 53 Smile Assistance
+alberta 152 45 Leno
+alberta 240 47 Alberta Sailor
+alberta 245 29 Aibakthing
+tur_dun01 159 40 Valerie
+tur_dun01 156 36 Survival Instructor ResQ
+tur_dun01 165 29 Sailor
+tur_dun01 160 81 Skul Stone
+tur_dun02 132 251 Turtle Tree Roots
+tur_dun03 105 74 Mudasamu
+tur_dun03 38 209 Blue Flame
+tur_dun03 104 171 Knight
+tur_dun03 105 76 Leader of the Knights
+tur_dun03 67 130 Knight
+tur_dun03 189 126 Knight
+tur_dun03 118 233 Turtle Stone
+job3_sha01 22 78 ?
+alberta 120 60 Guide
+alberta 111 59 Bulletin Board
+alberta 119 65 Phantasmagorika Spokesperson
+alberta 114 65 Storage Keeper
+alberta 113 60 Kafra Employee
+s_atelier 137 60 Part-timer
+s_atelier 136 70 Employee Titika
+s_atelier 168 65 Manager
+ra_fild01 225 325 Hunter Sarim
+ra_fild01 245 325 Suspicious Man
+ice_dun01 157 15 #mae_ice_cave_1
+ice_dun01 157 23 #mae_ice_cave_2
+ice_dun01 149 168 Magician's Friend
+ice_dun02 206 223 Red Flame
+job3_sha01 25 28 ?
+y_airport 138 46 Check-in Serviceroid
+yuno 59 212 Yuno Guide
+yuno 250 132 Woman
+yuno 257 140 Strange Grandma
+yuno 261 99 Sage Yklah
+yuno_in01 172 100 Old Man
+yuno_in01 163 101 Old Book
+yuno_in01 173 96 Luke's Songs Vol.1
+s_atelier 114 117 Part-timer
+s_atelier 124 128 Employee Limi GX
+s_atelier 167 129 Manager
+yuno 226 107 Tool Merchant
+yuno 222 116 Kasis
+yuno 208 164 Active little girl
+yuno 184 173 Freidrich
+yuno 179 174 wH/cCw
+aldebaran 143 115 skzQCw
+comodo 197 149 Comodo Guide
+comodo 195 150 Kafra Employee
+comodo 196 162 Haribe
+comodo 193 159 Elemental Point Stone Merchant
+comodo 193 151 Bor Robin
+umbala 102 154 Cooking Merchant
+umbala 92 159 Bertan
+umbala 99 158 Umbala Guide
+umbala 105 158 Eden Teleport Officer
+umbala 87 160 Kafra Employee
+umbala 106 160 Storage Keeper
+umbala 137 227 Umbala Kid
+umbala 139 227 Priest Dayan
+umbala 145 217 Chabimatan
+umbala 139 205 Utan Man
+umbala 163 256 Native
+umbala 163 257 Hibilaithan
+umbala 117 285 Bazo
+niflheim 52 147 Keedz
+niflheim 107 156 Roaming Man
+niflheim 185 205 Yhelle
+niflheim 195 211 Gigantia
+niflheim 224 243 Alreg
+niflheim 230 276 Red Flame
+niflheim 239 70 Yhelle
+niflheim 240 193 Kayron
+niflheim 209 180 Cooking Merchant
+niflheim 202 180 Kafra Employee
+niflheim 201 187 niflheim guide
+niflheim 200 184 Storage Keeper
+niflheim 200 191 Bulletin Board
+niflheim 153 215 Feylin
+niflheim 109 254 Egnigem
+niflheim 99 268 Reyghema
+niflheim 146 241 Depressing Man
+niflheim 187 280 Hein
+niflheim 313 70 Pleasant-Featured Lady
+niflheim 85 203 Yhelle
+niflheim 208 103 #Graveyard1
+niflheim 90 106 Spirit
+niflheim 149 81 Yhelle
+niflheim 209 144 Yhelle
+niflheim 350 258 Cursed Spirit
+niflheim 331 72 Waltboughst
+niflheim 102 54 Mad Man
+niflheim 169 71 #Graveyard2
+job3_sha01 73 80 ?
+rachel 138 73 Idle Merchant
+rachel 115 77 Kirke Sarha
+rachel 87 75 Cooking Merchant
+rachel 76 77 Rachel Priest
+ra_in01 257 269 Tool Merchant
+ra_in01 257 266 Black Market Dealer
+ra_in01 256 273 Elemental Point Stone Merchant
+comodo 211 155 Roaming Bard
+yuno 165 111 Juno Sage
+yuno 197 114 Taming Merchant
+yuno 205 103 Outlet
+yuno 217 114 Cute Child
+yuno 221 115 Wrapping Employee
+yuno 130 173 Cooking Merchant
+yuno 129 156 Chainheart
+yuno 103 225 Scrutiny Association#ti
+y_airport 158 46 Check-in Serviceroid
+y_airport 148 46 Check-in Serviceroid
+y_airport 143 54 ÀüÁ÷¾Ë¸²ÀÌ#yu02
+y_airport 128 46 Check-in Serviceroid
+airplane 236 63 Hallen
+airplane 238 54 Traveler
+airplane 250 58 Guide Serviceroid
+airplane 243 73 Boarding Serviceroid
+lhz_airport 138 43 Check-in Serviceroid
+lhz_airport 148 43 Check-in Serviceroid
+lighthalzen 254 83 dolangmal
+lighthalzen 247 82 Lighthalzen Guide
+lighthalzen 239 64 Jade
+lighthalzen 233 82 Sung
+lighthalzen 209 80 Krongast
+lighthalzen 192 63 Sergei
+lighthalzen 176 65 Kimmy
+lighthalzen 163 60 Kafra Voting Staff
+lighthalzen 154 60 Zonda Voting Staff
+lighthalzen 143 68 Strange Guy
+lighthalzen 138 50 Mauro
+lighthalzen 125 68 Kemp
+lighthalzen 112 44 Flower Girl
+lighthalzen 89 73 Sameer
+lighthalzen 69 75 Fruit Merchant
+lighthalzen 45 59 Janice
+s_atelier 15 65 Part-timer
+s_atelier 25 75 Manager
+s_atelier 26 68 Employee Vito
+s_atelier 73 65 Vicente
+s_atelier 70 66 Doomk
+lighthalzen 88 79 Dono
+lighthalzen 153 86 Maroll Battle Recruiter
+lighthalzen 164 86 Eden Teleport Officer
+lighthalzen 182 89 Relaxed-Looking Lady
+hu_fild01 140 163 Gate
+tha_scene01 139 204 Karian
+tha_scene01 140 200 #mae_receipt
+tha_t01 149 78 Dice Lapa
+tha_t01 140 78 Lie Knizier
+job3_sha01 71 27 ?
+aldebaran 133 119 Eden Teleport Officer
+payon 193 108 skzQCw
+payon 174 113 Phantasmagorika Spokesperson
+prontera 164 173 skzQCw
+prontera 163 178 Madogear Manager
+prontera 170 183 Kid
+prontera 165 194 Gondul
+prt_in 63 69 Dietrich
+prt_in 56 68 Vurewell
+prt_in 56 57 Sheep
+prt_in 63 60 Hollgrehenn
+prt_in 64 57 Polinn
+prt_in 63 54 Repairman
+prt_in 73 87 Chivalry Member
+prontera 157 187 Smile Assistance
+prontera 155 190 Kriemhild
+moc_para01 46 34 Leno
+thor_v01 37 234 Hot Land Surface
+prontera 167 203 Skoegul
+prontera 163 204 Man from Morroc
+prontera 168 228 Rune Seller
+prontera 158 224 IC7nCw
+prontera 156 212 Cooking Merchant
+prontera 156 226 TS7nCw
+prontera 153 224 Uy7nCw
+prontera 172 230 Nephia
+prontera 146 218 Lady
+prt_in 172 130 Weapon Merchant
+prontera 218 211 Taming Merchant
+prontera 248 212 Busy Boy
+veins 296 184 Towner
+prontera 223 99 Guard
+prontera 229 104 Guard
+alberta 237 71 Optamara Crew
+alberta 245 82 Crewman
+alberta 175 138 Fisherman Bedrova
+alberta 168 138 Captain of Smuggler ship
+alberta 117 135 Elin
+alberta 167 135 Cooking Merchant
+tur_dun01 203 155 Turtle stone
+prontera 202 122 Kid
+rachel 163 152 imir3#rachel
+ice_dun01 154 13 Dispatched Instructor
+ice_dun02 153 18 Illusion Stone Researcher
+ice_dun02 150 11 #tofrozen
+ice_dun02 120 105 Man Stuck in Ice
+ice_dun01 154 13 Dispatched Instructor
+izlude 120 254 Novice WoE Event Monument
+yuno 218 97 Tool Merchant
+comodo 208 155 Valkyrja's Whisper
+umbala 80 146 Yuwooki
+yggdrasil01 220 47 #pilgrimage
+malangdo 127 111 Strange Cat
+malangdo 135 118 wkrQCw
+malangdo 128 103 Blue Flame Compass
+malangdo 142 120 Suspicious Sand Pile
+malangdo 147 117 Innkeeper
+malangdo 151 120 Minstrel
+malangdo 149 120 Wanderer
+malangdo 221 155 Crack
+malangdo 208 159 3EzQCw
+malangdo 220 160 Richard
+malangdo 214 163 Elemental Point Stone Merchant
+malangdo 218 165 Special vending machine
+malangdo 233 180 Dark MachineTX100
+malangdo 220 167 Coin exchanger CX-1
+malangdo 224 172 Clink
+malangdo 221 174 3EzQCw
+malangdo 236 179 Dark Merchant K
+malangdo 242 175 Suspicious Sand Pile
+malangdo 232 189 Lubricant exchangerTX140
+malangdo 246 184 1st Rate Point
+malangdo 216 168 Cat Trainer
+malangdo 232 163 Tool Cat Merchant
+malangdo 213 167 Mayomayo
+malangdo 233 160 Wrapping Cat
+malangdo 239 157 Crack
+malangdo 234 153 Fallen angel meister
+malangdo 181 119 Eff
+malangdo 136 122 Suspicious Sand Pile
+moc_fild20 354 183 Continental Guard
+moc_fild20 349 179 Rift Guard
+moc_fild20 368 197 Cat
+moc_fild22b 182 179 Cat Hand Agent
+mid_camp 210 292 Camp Teleporter
+mid_camp 213 286 Expedition Guard
+mid_camp 212 290 Dimensional Gap Guide
+mid_camp 207 290 Dimensional Gap Guide
+mid_camp 206 286 Expedition Messenger
+mid_camp 203 286 Expedition Messenger
+mid_camp 209 286 Expedition Messenger
+mid_camp 222 283 Marian
+mid_camp 184 263 Black Market Dealer
+mid_camp 179 258 Ford
+mid_camp 188 254 Monster Scholar
+mid_camp 166 248 Sorcerer
+mid_camp 173 257 Shelby
+mid_camp 165 245 Ryosen
+mid_camp 148 222 Theore
+mid_camp 49 154 #env_clear
+mid_camp 52 148 Dirt
+mid_camp 30 168 Gerard
+mid_camp 13 143 Camp Guard
+mid_camp 13 138 Dispatched Rune Knight
+spl_fild02 377 149 Dispatched Instructor
+spl_fild02 53 242 Teleport Cat No.3
+spl_fild02 13 241 #Barricade_1
+splendide 124 212 Exhausted Soldier
+splendide 89 235 Fairy
+splendide 121 260 Daphrer
+splendide 121 259 Fairy
+splendide 134 280 Purifier
+splendide 142 315 Fairy
+splendide 168 301 Pauchon
+splendide 267 368 Contact Officer
+splendide 262 376 Laphine Soldier
+niflheim 125 65 NSXkCw
+lighthalzen 202 94 Wallace
+lighthalzen 159 93 ÀüÁ÷¾Ë¸²ÀÌ#lhz01
+yuno 111 156 Euslan
+tha_t01 160 84 Avril
+aldebaran 146 124 Town Girl
+yuno 129 150 Valerie
+iz_ac01 69 36 Otter Samssoon
+iz_ac01 54 49 #b_Recovery Taekwon1
+iz_ac01 60 43 Healer
+iz_ac01 68 49 General Store Owner Quary
+iz_ac01 77 44 [Hospital]
+prontera 134 125 Saint Gravity
+payon 154 170 Hajin
+payon 151 182 Guide
+payon 153 182 Zonda Voting Staff
+payon 160 183 Notice
+payon 144 173 Antonio
+payon 145 178 Begnahd
+payon 132 235 Monster Scholar
+payon 143 143 Slotter Apprentice
+gef_fild10 69 340 Bulletin Board
+in_orcs01 38 175 Hooksha
+in_orcs01 20 172 Rumin
+gef_fild10 73 340 Kafra Employee
+gef_fild10 76 340 Storage Keeper
+gef_fild10 78 340 Raid Captain
+gef_fild10 83 335 Dimension Portal
+in_orcs01 18 171 Leno
+in_orcs01 19 172 #fgt_re01
+morocc 134 111 Bard
+izlude 147 131 Repairing Blacksmith
+prontera 248 153 Doll Merchant
+prontera 244 169 Leablem
+prt_fild03 180 163 Yoyo Tails?
+prt_fild03 226 170 Solid Shells?
+prt_fild03 284 190 Raccoon Leaf?
+prt_fild03 365 255 Ascetic
+prt_monk 53 255 Valkyrja's Whisper
+prt_monk 59 253 Valerie
+prt_monk 59 247 Guarding Monk
+prt_fild03 262 201 Yam?
+mjolnir_11 175 29 #mj11_find_2
+mjolnir_11 29 220 #mj11_find_1
+mjolnir_10 374 215 #mj10_find_2
+mjolnir_10 201 355 #mj10_find_1
+mjolnir_10 27 258 #mj10_find_5
+mjolnir_08 359 258 #mj08_find_4
+mjolnir_08 175 225 #tr120039
+mjolnir_08 39 239 #mj08_find_1
+prt_monk 61 246 Valkyrja
+prt_fild06 182 290 Fluff
+monk_in 99 58 Sensei Moohae
+prt_fild06 22 268 nSHkCw
+geffen 193 152 Taming Merchant
+geffen 168 175 Notice
+geffen 156 190 Orwalk
+geffen 123 203 Guide
+geffen 110 200 Sage Welshyun
+mjolnir_01 217 34 #mj01_02
+mjolnir_01 32 309 #mj01_01
+mjolnir_01 135 168 Historian
+mjolnir_01 312 269 Dog
+mjolnir_01 313 269 Dazed Boy
+mjolnir_01 364 256 #mj01_find
+mjolnir_02 78 258 #mj02_find_2
+mjolnir_02 90 195 #mj02_01
+mjolnir_08 36 344 #mj08_find_2
+prt_monk 251 255 Touha
+izlude 29 98 ÀüÁ÷¾Ë¸²ÀÌ ¸±¸®
+prt_fild05 335 225 Leno
+prontera 105 87 Gift Merchant
+prt_fild05 335 225 Leno
+mjolnir_10 75 22 #mj10_find_4
+mjolnir_10 75 22 #mj10_find_4
+prt_monk 225 180 Hyunmoo
+prt_monk 199 169 Door Keeper
+monk_test 329 61 Bashu
+monk_test 316 69 Training Monk
+monk_test 308 134 Purification Stone
+monk_test 319 139 Tomoon
+monk_test 309 146 Friar Patrick
+monk_test 306 151 Baphomet's Grave
+monk_test 82 85 Proctor
+monk_test 95 85 Proctor#btl
+monk_test 88 91 Proctor
+monk_test 140 181 mob_monk#2_1
+monk_test 150 164 mob_monk#2_2
+monk_test 158 192 mob_monk#2_3
+monk_test 162 182 mob_monk#2_5
+monk_test 165 186 mob_monk#2_4
+gef_fild05 326 315 nSHkCw
+gef_fild05 297 271 nSHkCw
+gef_fild05 253 256 nSHkCw
+moc_fild12 151 372 Tree
+moc_fild12 113 366 Tree
+moc_fild12 92 345 Tree
+moc_fild17 358 277 Wandering Boy
+moc_fild17 209 235 Suspicious Skeleton Statue
+moc_fild12 160 372 majabara
+moc_fild12 125 374 Tree
+moc_fild17 269 105 #tr120022
+moc_fild12 160 365 Ashe#3
+moc_fild12 166 370 Tree
+moc_fild17 219 352 Tomb
+prontera 197 188 Beeyo
+prontera 184 177 Refine Master
+prt_in 61 141 Inn Employee
+prt_in 56 140 PVP Narrator
+prt_in 52 140 Gate Keeper
+prt_in 47 141 An Old Man
+prt_in 49 172 Marienne
+prt_in 47 173 Morrison
+prontera 184 177 Refine Master
+prontera 197 188 Beeyo
+prt_in 61 141 Inn Employee
+prt_in 56 140 PVP Narrator
+prt_in 52 140 Gate Keeper
+prt_in 47 141 An Old Man
+pvp_y_room 86 85 Fight Square Reception Staff
+pvp_y_room 86 85 Fight Square Reception Staff
+geffen 109 123 Repherion
+malangdo 214 124 Thanks Ticket Machine
+malangdo 221 139 Suspicious Sand Pile
+malangdo 219 196 3EzQCw
+malangdo 207 195 3EzQCw
+malangdo 215 201 [Meow Team]Roku
+malangdo 204 194 3EzQCw
+malangdo 214 204 [Meow Team]Rosy
+malangdo 212 204 Beginning Compass
+malangdo 211 203 [Meow Team]Charo
+malangdo 206 192 3EzQCw
+malangdo 186 201 Gosigee
+malangdo 184 199 5kzQCw
+malangdo 179 201 5kzQCw
+malangdo 183 202 Godoree
+malangdo 177 202 Gonanee
+malangdo 175 206 Gobonge
+malangdo 182 203 5kzQCw
+malangdo 178 205 5kzQCw
+malangdo 181 205 Gobulee
+malangdo 180 202 Gobyungee
+malangdo 173 199 Crack
+malangdo 167 215 EkzQCw
+malangdo 165 214 EkzQCw
+malangdo 165 211 0kzQCw
+malangdo 164 203 Cat Trainer
+malangdo 161 197 Eryu
+malangdo 162 183 Crack
+malangdo 155 179 #ml2
+malangdo 150 195 Suspicious Sand Pile
+iz_ac01 85 29 Slow Mailbox
+iz_ac01 85 44 Academy Instructor Rena
+iz_ac01 86 52 Novice
+iz_ac01 82 41 Novice
+iz_ac02 205 41 Job Change Guide Suja
+iz_ac02 208 40 Shorty
+iz_ac02 203 46 [Swordman Classroom]
+iz_ac02 207 43 1step_warp#iz_ac02_a
+iz_ac02 212 46 [Rest Area]
+iz_ac02 207 60 2step_warp#iz_ac02_a
+iz_ac02 203 62 [Taekwon Classroom]
+iz_ac02 212 62 [Gunslinger Classroom]
+iz_ac02 207 76 1step_warp#iz_ac02_a
+iz_ac02 203 78 [Archer Classroom]
+iz_ac02 212 78 [Mage Classroom]
+iz_ac02 207 92 1step_warp#iz_ac02_a
+iz_ac02 203 94 [Thief Classroom]
+iz_ac02 207 108 1step_warp#iz_ac02_a
+iz_ac02 60 177 Merchant Guild Staff
+iz_ac02 53 171 Steward Aydin
+iz_ac02 50 169 Salim Hamid
+iz_ac02 203 110 [Merchant Classroom]
+iz_ac02 204 112 [Criatura Principal Office]
+iz_ac02 212 94 [Ninja Classroom]
+iz_ac01 133 34 Broke Trainee
+iz_ac01 122 44 [Restaurant]
+iz_ac01 117 54 Instructor
+yuno_fild07 225 144 Adventurer
+yuno_fild07 218 154 Adventurer
+yuno_fild07 217 149 Adventurer
+yuno_fild07 217 155 Adventurer
+yuno_fild07 216 157 Guide Elisha
+yuno_fild07 218 159 Adventurer
+yuno_fild07 224 152 Adventurer
+yuno_fild07 221 155 Adventurer
+yuno_fild07 221 157 Adventurer
+yuno_fild07 225 166 Merchant
+yuno_fild07 231 171 Team Member Kusekili
+yuno_fild07 228 172 Leader Maxim
+yuno_fild07 232 176 Student Ernest
+yuno_fild07 230 176 Team Member Nonda
+yuno_fild07 211 179 Excavator Guide
+jupe_cave 147 52 jupe_entrance#2
+jupe_cave 37 55 Scholar
+juperos_01 48 243 Rekenber Guard
+yuno_fild07 247 195 syLkCw
+yuno_fild07 208 175 jupe_entrance
+izlude 197 205 Sailor
+dali 137 87 Alliance Post Dispatched Employee
+dali 120 77 Party member
+dali 120 81 Party member
+dali 117 81 Party member
+dali 117 79 Party member
+dali 119 78 Party member
+dali 112 95 Cat Paw Storage Cat
+dali 109 94 Cat Paw Merchant
+dali 119 76 Party member
+dali 118 83 Party member
+dali 115 85 Party Leader
+dali 106 93 Storage Keeper
+dali 105 82 Jumpy Knight
+dali 102 83 Merchant Prince
+dali 130 107 Leon the Adventurer
+dali 139 118 Dimensional Device
+aldebaran 139 63 Guide Soldier
+aldebaran 152 63 Merchant
+aldebaran 144 59 pyHkCw
+aldebaran 114 56 Rogue Agent
+aldebaran 113 70 Forger Munster
+aldebaran 81 61 Shell Gathering Lady
+aldebaran 60 70 Sylvia
+alde_alche 24 188 Guild Seller
+alde_alche 27 185 Alchemist Guildsman
+alde_alche 31 186 Craft Book Salesman
+alde_alche 35 186 Alchemist Guildsman
+alde_alche 38 184 Ingredient Supplier
+alde_alche 38 181 Valerie
+morocc 187 97 Disaster Victim
+morocc 193 100 Baneful Herb Seller
+morocc 202 110 Volunteer-Morroc
+morocc 203 87 Taming Merchant
+mid_camp 45 148 Botanist
+spl_fild02 326 171 School of Fish
+spl_fild02 321 169 School of Fish
+splendide 139 178 Exhausted Soldier
+splendide 164 188 Exhausted Soldier
+splendide 180 223 Fairy
+bif_fild01 147 64 #tr120092
+bif_fild01 318 159 Bifrost Teleporter
+bif_fild01 155 334 Purification Stone
+bif_fild01 158 340 Laphine Soldier
+bif_fild01 155 338 Purification Stone
+bif_fild01 161 355 Log Tunnel
+1@mist 97 30 Mysterious Young Man#
+1@mist 89 29 #Whisper_003
+yuno_in01 34 30 Wrapping Employee
+yuno_in01 25 34 Tool Merchant
+juperos_01 242 91 Rekenber Guard
+juperos_01 123 92 Stone Statue
+iz_ac02 62 139 Rumin
+iz_ac02 55 134 Bercasell
+iz_ac02 52 136 Visiting Instructor Mayshell
+iz_ac02 49 134 Vicente
+iz_ac02 46 142 Thief Guild Staff
+izlude 166 156 Soldier
+izlude 207 167 Arena
+pay_fild04 257 95 #tr120027
+pay_fild08 188 153 Mushroom Spores?
+pay_fild08 218 283 Man
+pay_fild08 237 345 #tr120029
+pay_arche 39 128 Mischievous Kid
+pay_fild07 365 37 #tr120028
+yuno 327 108 Kafra Employee
+yuno 330 100 Knight
+prontera 88 113 gD3NCw
+yuno_fild06 262 220 #tr120057
+izlude_in 72 98 Taming Merchant
+izlude_in 73 99 Madogear Specialist
+izlude_in 73 101 Ninja Tool Merchant
+izlude_in 59 94 Dorian
+izlude_in 54 92 Strange Machine
+izlude_in 73 103 Arrow Merchant
+izlude_in 74 104 Bullet Bag Merchant Kenny
+izlude_in 72 110 Trader
+izlude_in 55 105 Monster Tamer
+izlude_in 69 116 Maurice
+izlude_in 73 105 Ammunition Dealer
+izlude_in 70 127 Armor Merchant
+izlude_in 57 110 Tool Merchant
+izlude_in 55 110 Wrapping Employee
+izlude_in 59 113 High Potion Seller
+izlude_in 60 127 Weapon Merchant
+izlude 102 150 Wedding Secretary
+izlude 198 213 Captain Carocc
+izlu2dun 108 68 Wandering Merchant
+izlude 57 159 Red
+izlude 55 170 Mercenary Merchant
+izlude 55 159 Cebalis
+izlude 97 147 Dad
+prt_fild08 299 332 Jellopy?
+prt_fild06 298 304 #tr120006
+prt_fild06 127 85 Chrysalis?
+umbala 140 157 Utan Man
+umbala 146 157 Utan Man
+umbala 149 165 Utan Kid
+umbala 177 153 Pasto
+umbala 193 208 Utan Man
+umbala 221 193 #Skulldoor
+umbala 215 181 Billik
+payon 143 165 Repairman
+payon 140 151 Seiyablem
+payon 140 174 Sheep
+um_in 44 71 Utan Shaman
+umbala 59 243 Utan Kid
+um_in 39 122 Utan Chief
+morocc_in 141 67 Weapon Merchant
+morocc_in 141 60 Armor Merchant
+morocc_in 128 66 Arrow Merchant
+morocc_in 128 68 Ammunition Dealer
+morocc_in 128 70 Ninja Tool Merchant
+morocc_in 128 72 Madogear Specialist
+morocc_in 132 57 Weapon Merchant
+iz_dun02 112 96 Immortal Hearts?
+alberta 245 74 Sea Captain
+alberta 245 62 Kunlun Envoy
+amatsu 194 79 Sea Captain
+amatsu 202 91 Amatsu Guide
+amatsu 185 115 Drunken Man
+amatsu 206 150 Cooking Merchant
+amatsu 205 163 Mimi
+amatsu 189 166 Kouji
+amatsu 251 283 Guide Man
+morocc 201 30 Zaka
+moc_fild12 168 365 Tree
+moc_fild12 169 351 Tree
+moc_fild12 186 370 Tree
+umbala 138 196 Bungee Jump
+um_in 158 71 Utan villager
+um_in 139 48 Phrenetan
+um_in 158 127 Arrow Merchant
+um_in 154 127 Ninja Tool Merchant
+um_in 152 125 Cranky Looking Guy
+um_in 156 127 Ammunition Dealer
+um_in 160 125 Weapon Merchant
+um_in 152 127 Madogear Specialist
+mid_camp 192 239 Notice for criminal
+mid_camp 197 237 Schwartzwald Mechanic
+mid_camp 207 234 Teleport Cat No.4
+mid_camp 212 229 Dispatched Instructor
+mid_camp 212 237 Camp Guard Captain
+mid_camp 222 218 Hansenne
+mid_camp 224 237 Elemental Point Stone Merchant
+mid_camp 242 238 Riding Creature Master
+mid_camp 283 198 Bazett Teablack
+mid_camp 336 171 Camp Guard
+man_fild01 43 234 Dispatched Instructor
+man_fild01 59 261 #evt_lumis
+man_fild01 70 246 Mysterious Rock
+man_fild01 80 248 Alberto
+man_fild01 180 170 Mysterious Rock
+man_fild01 170 318 Mysterious Rock
+mid_camp 273 242 Theodore
+mid_camp 271 244 Yerne
+mid_camp 255 244 Galfos
+mid_camp 267 258 Post
+mid_camp 264 263 Diego
+mid_camp 255 269 Wet Firewood
+mid_camp 261 284 Instructor
+mid_camp 271 299 Historian Magniffer
+mid_camp 205 312 #moc2_talkevent01
+mid_camp 199 311 Mr. Kidd
+mid_camp 256 272 Defaria
+mid_camp 191 206 Manager
+spl_fild02 304 151 Tree
+umbala 137 94 Bulletin Board
+umbala 128 94 Umbala Guide
+um_in 103 115 Wrapping Employee
+um_in 94 123 Bertztan
+um_in 104 124 Tool Merchant
+payon 142 179 Jihu
+yuno_in01 17 30 Wagan
+hugel 186 147 Check-in Serviceroid
+hugel 189 143 Young Man
+hugel 196 164 El Schatt
+hugel 198 169 #hgTree
+hugel 187 172 Guide Rich King
+hugel 126 151 Emily
+hugel 102 161 Erjan
+hugel 100 149 Fisherman Ein
+hugel 93 153 Eden Teleport Officer
+hugel 91 158 Storage Keeper
+hugel 91 152 Sign
+hugel 91 142 Blacksmith Dry
+hugel 87 139 Maewan
+hugel 76 134 Neha
+hugel 70 137 Shede
+hugel 84 125 Layoma
+hugel 88 168 Zonda Employee
+hugel 85 165 Kayplas
+hugel 77 167 Fruit Shop Owner
+hugel 100 103 Perfitz
+hugel 107 67 Torpy
+hugel 98 56 Hugel Guide Granny
+hu_fild06 190 367 Torpy's Mom
+hu_fild06 194 341 Moks Mushroom
+hu_fild06 155 309 Moks Bugs
+hu_fild06 34 123 Postell Schuwell
+hu_fild05 342 130 Kim Dancer
+hu_fild05 335 152 #hu_find_1
+hu_fild05 193 98 #fildshout02
+hu_fild05 81 111 #fildshout01
+hu_fild05 69 147 #fildshout10
+hu_fild05 42 205 #hu_find_3
+hu_fild04 368 180 Traces
+hu_fild04 321 131 Traces
+moc_fild20 354 174 Continental Guard
+hu_fild06 198 339 Moks Mushroom
+payon 192 176 Gooho Ahn
+pay_fild07 126 49 Insect Feelers?
+izlude 174 164 Cuskoal
+moc_fild03 175 201 Wolf Claws?
+pay_fild01 167 243 #tr120024
+orcsdun01 28 158 Dimension Portal
+gef_fild09 227 29 Bulletin Board
+gef_fild09 296 59 Hidden Cave
+gef_fild01 104 111 Spawn?
+prt_fild05 270 212 Culvert Guardian
+prt_fild05 278 220 Bulletin Board
+prt_fild05 290 224 Kafra Employee
+prt_fild05 290 221 Tool Merchant
+orcsdun01 161 135 Raid Knight
+prontera 73 134 Milk Merchant
+gef_fild10 109 23 Bulletin Board
+gef_fild11 128 351 Raid Vice-Captain
+gef_fild11 177 227 Raid Knight
+gef_fild07 108 161 Roda Frog
+gef_fild13 113 274 Yesnelph
+gef_fild13 197 242 Britoria Instructor
+gef_fild13 198 246 Click MeowMeow-GX
+gef_fild13 251 117 Storage Keeper
+gef_fild13 212 79 Repherion
+gef_fild13 211 71 Repherion
+gef_fild13 155 54 Repherion
+gef_fild13 202 31 Bulletin Board
+gef_fild13 144 244 Yesnelph
+prontera 76 283 uCPkCw
+prontera 101 288 Shuger
+prontera 47 339 Guard
+prontera 59 339 Help Wanted: Monster Raids
+prt_in 75 107 Sir Andrew
+prt_in 88 105 Recruiter
+prt_in 88 108 Valerie
+prt_in 82 98 Simon Mayace
+prt_in 85 99 Knight
+prt_in 88 101 Chivalry Captain
+prt_in 83 106 Valkyrja's Whisper
+prt_in 79 94 Sir Windsor
+prt_in 87 92 Sir Gray
+prt_in 71 91 Sir Siracuse
+prt_in 70 99 Sir Edmond
+prt_in 69 107 Lady Amy
+prt_in 75 88 Leon Von Frich
+job_knt 89 106 Knight Windsor
+job_knt 43 146 Out1
+job_knt 43 52 Out2
+job_knt 143 152 Out3
+prontera 41 337 Mercenary Guild Manager
+prontera 54 240 Tono
+prontera 62 339 Chivalry Staff
+job_knt 143 57 Warp#tst
+prontera 52 344 Guard
+moc_fild12 83 376 Tree
+moc_fild12 57 347 Tree
+moc_fild12 42 369 Tree
+moc_fild12 55 376 Tree
+comodo 322 178 Comodo Guide
+cmd_fild01 40 320 Explorer
+comodo 187 153 Hullaris
+comodo 180 153 Sonotora
+cmd_in01 79 182 Tool Merchant
+cmd_in01 84 178 Wrapping Employee
+comodo 224 187 Muff
+cmd_fild01 112 200 #tr120044
+um_in 144 45 Umpokoriohtan
+um_in 141 46 #!@#$%
+beach_dun3 102 71 #tr120116
+payon 210 44 Artisan Kaibara
+payon 209 44 Rogue Guild Agent
+cmd_fild01 55 160 Heap of Earth
+glast_01 369 308 Bulletin Board
+glast_01 212 126 #fgt_re04
+gl_church 148 5 Subtle Traces
+glast_01 195 131 Dispatched Instructor
+glast_01 370 308 IC7nCw
+glast_01 205 131 Claude
+gl_church 139 90 Subtle Traces
+gl_church 158 100 #clues_about_traces
+gl_church 143 125 Subtle Traces
+gl_church 126 62 Subtle Traces
+gl_church 173 88 Subtle Traces
+gl_church 158 103 Subtle Traces
+prt_fild08 175 374 Bard
+prt_fild08 203 222 #tr120008
+moc_fild01 84 19 Continental Guard
+moc_fild12 35 303 Serutero
+cmd_fild08 324 163 Stone Hearts?
+cmd_fild06 221 108 #tr120048
+moc_fild12 236 352 Tree
+moc_fild12 229 362 Tree
+moc_fild12 218 375 Tree
+morocc 223 102 Volunteer-Morroc
+morocc 226 102 Volunteer-Morroc
+morocc 228 104 Lartal
+morocc 242 133 Merchant
+morocc 248 159 Young Man
+morocc 270 159 Leablem
+morocc 281 178 Shaze
+morocc 296 213 Guide
+moc_fild20 38 174 Continental Guard
+moc_fild20 209 332 Rift Guard
+moc_fild20 203 336 Continental Guard
+moc_fild20 215 336 Continental Guard
+moc_fild20 189 21 Continental Guard
+moc_fild20 200 21 Continental Guard
+moc_fild16 124 381 Continental Guard
+prontera 134 303 Wall
+prontera 140 304 Old Soldier
+prontera 147 305 Notice
+prontera 124 297 Tialfi
+prontera 58 349 Peco Peco Manager
+prontera 66 358 Knight
+prontera 69 351 #tour
+prontera 72 352 Knight Master
+prontera 73 357 Knight
+prontera 78 354 Knight
+aldebaran 143 132 Clock Tower Manager
+aldebaran 140 130 #jm_alde_clock
+aldebaran 117 167 Rumin
+aldebaran 116 166 #fgt_re05
+aldebaran 136 133 Bulletin Board
+aldebaran 142 128 Karian
+izlude_in 63 165 sword_out
+izlude_in 74 172 Swordman Guild Member
+izlude_in 70 168 Swordsman 2nd Job Change Counselor
+izlude_in 68 170 Swordsman Phodin
+izlude_in 69 177 Novice Vending Machine
+izlude_in 118 175 Knight De Thomas
+izlude_in 125 164 Aaron
+yuno_fild04 165 245 Dismal Guy
+aldebaran 117 167 Rumin
+airplane_01 245 48 boom5#airplane
+payon 155 96 Cat Paw Shrimp Merchant
+ve_in 263 303 Cat Paw Shrimp Merchant
+payon 137 178 Hakhim
+yuno 151 183 ´Ï¸£¿£ ´ë½Å°ü
+prontera 144 46 oEjtCw
+geffen 129 65 ´Ï¸£¿£ ´ë½Å°ü
+aldebaran 140 119 ´Ï¸£¿£ ´ë½Å°ü
+yuno 151 183 ´Ï¸£¿£ ´ë½Å°ü
+yuno_in02 48 67 Valkyrja's Whisper
+yuno_in02 38 61 Dean of the Academy
+yuno_in02 43 62 Valerie
+yuno_fild03 40 150 Museum Employee
+moc_para01 41 167 Reno
+yuno_fild12 76 268 #tr120053
+iz_ac02 143 55 Cream Puff
+iz_ac02 62 51 Swordsman Instructor
+iz_ac02 53 48 Swordsman Substitute Instructor
+iz_ac02 53 53 Swordsman Guild Staff
+iz_ac01 120 44 Novice
+valkyrie 53 56 Gypsy
+valkyrie 44 42 High Priest
+valkyrie 53 42 Champion
+payon 237 64 Worried Grandma
+payon 239 64 Worried Grandpa
+prontera 139 98 Vigilante Guide
+izlude 138 183 Vigilante Penne
+izlude 168 198 Vigilante Guide
+izlude 117 165 Cat Paw Shrimp Merchant
+izlude 95 146 Mom 

@@ -1,0 +1,8 @@
+airpship "airplane_01",243,74,"(We have arrived at Izlude|Chegamos a Izlude|LQzR)","izlude",200,73,x;
+airpship "airplane_01",243,74,"(We have arrived at Rachel|Chegamos a Rachel|NwzR)","ra_fild12",292,204,x;
+airpship "airplane_01",243,74,"(We have arrived at Juno|Chegamos a Juno|MgzR)","y_airport",143,39,x;
+
+airpship "airplane",243,73,"(We have arrived at Juno|Chegamos a Juno|0dbE)","y_airport",143,39,x;
+airpship "airplane",243,73,"(We have arrived at Einbroch|Chegamos a Einbroch|xtbE)","airport",143,39,x;
+airpship "airplane",243,73,"(We have arrived at Lighthalzen|Chegamos a Lighthalzen|y9bE)","lhz_airport",143,39,x;
+airpship "airplane",243,73,"(We have arrived at Hugel|Chegamos a Hugel|1tbE)","hugel",183,149,x;

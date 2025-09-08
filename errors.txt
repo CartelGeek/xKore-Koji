@@ -1,0 +1,49 @@
+OpenKore version what-will-become-2.1
+@ai_seq = items_take route
+Network state = 5
+Network handler = Network::XKoreProxy
+Revision: ctime:2025_07_25
+Loaded plugins:
+  plugins/breakTime/breakTime.pl (breakTime; description: Automatically disconnect and reconnect at certain times of the day)
+  plugins/eventMacro/eventMacro.pl (eventMacro; description: allows usage of eventMacros)
+  plugins/item_weight_recorder/item_weight_recorder.pl (item_weight_recorder; description: item_weight_recorder plugin)
+  plugins/LatamChecksum/LatamChecksum.pl (LatamChecksum; description: Latam checksum for xKore 3)
+  plugins/LATAMTranslate/LATAMTranslate.pl (LATAMTranslate; description: Fixes issues with localized strings.)
+  plugins/macro/macro.pl (macro; description: allows usage of macros)
+  plugins/map/map.pl (map; description: map)
+  plugins/mapNormalizer/mapNormalizer.pl (mapNormalizer; description: Normalizes map names like izlude_a => izlude)
+  plugins/mobName/mobName.pl (mobName; description: Replaces monster names using mob_db.txt)
+  plugins/npcName/npcName.pl (npcName; description: TraduÃ§Ã£o de NPCs)
+  plugins/otp/otp.pl (otp; description: Handles OTP requests by generating TOTP)
+  plugins/profiles/profiles.pl (profiles; description: Profiles Selector)
+  plugins/raiseSkill/raiseSkill.pl (raiseSkill; description: adiciona pontos de habilidade automaticamente)
+  plugins/raiseStat/raiseStat.pl (raiseStat; description: adiciona pontos de atributo automaticamente)
+  plugins/reconnect/reconnect.pl (reconnect; description: v1.0)
+  plugins/xConf/xConf.pl (xConf; description: commands for change items_control, mon_control, pickupitems, priority)
+
+Error message:
+Cannot locate automacro module eventMacro::Condition::Inventory.
+
+Stack trace:
+Trace begun at plugins\eventMacro\eventMacro\Core.pm line 369
+eventMacro::Core::load_condition_module('eventMacro::Core=HASH(0xbdffa5c)', 'eventMacro::Condition::Inventory') called at plugins\eventMacro\eventMacro\Core.pm line 318
+eventMacro::Core::create_automacro_list('eventMacro::Core=HASH(0xbdffa5c)', 'HASH(0x58c3a0c)') called at plugins\eventMacro\eventMacro\Core.pm line 56
+eventMacro::Core::new('eventMacro::Core', 'C:\xKore 3\Bots\Kina\eventMacros.txt') called at C:\xKore 3\plugins\eventMacro\eventMacro.pl line 121
+eventMacro::parseAndHook('C:\xKore 3\Bots\Kina\eventMacros.txt') called at C:\xKore 3\src\Settings.pm line 583
+Settings::loadByHandle(67, 'CODE(0x48a14cc)') called at C:\xKore 3\src\Settings.pm line 643
+Settings::loadFiles('ARRAY(0x38ae1b4)', 'CODE(0x48a14cc)') called at C:\xKore 3\src\Settings.pm line 621
+Settings::loadAll('CODE(0x48a14cc)') called at src\Misc.pm line 5327
+eval {...} at src\Misc.pm line 5322
+Misc::parseReload('all') called at src\Commands.pm line 4983
+Commands::cmdReload('reload', 'all') called at src\Commands.pm line 892
+Commands::run('reload all') called at src\functions.pl line 1112
+main::parseInput('reload all') called at src\functions.pl line 63
+main::mainLoop at src\Interface.pm line 75
+Interface::mainLoop('Interface::Console::Win32=HASH(0x4284e2c)') called at openkore.pl line 97
+main::__start at start.pl line 136
+
+Interrompido nestá linha:
+  	eval "use $condition_module";
+* 	if ($@ =~ /^Can't locate /s) {
+  		FileNotFoundException->throw("Cannot locate automacro module ".$condition_module.".");
+

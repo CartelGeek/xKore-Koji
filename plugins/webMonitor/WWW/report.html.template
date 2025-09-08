@@ -1,0 +1,85 @@
+{{_header.html}}
+
+<script type="application/javascript" defer="defer">
+	function send_command_reset() {
+		window.location.href = '../handler?csrf={csrf}&command=exp reset&page=report.html';
+	}
+</script>
+
+<div class="span10">
+  <div class="row-fluid">
+    <div class="span10">
+      <div class="span3">
+        <div align="center">
+          <div class="thumbnail job" id="job{characterSexID}{characterJobID}"></div>
+        </div>
+        <strong>HP</strong>
+        <h6 align="right"><span class="value_characterHP">{characterHP}</span>/<span class="value_characterHPMax">{characterHPMax}</span></h6>
+        <div class="progress" rel="tooltip" title="{characterHPPercent}%">
+          <div class="bar bar-success progress_characterHPPercent" style="width: {characterHPPercent}%;"></div>
+        </div>
+        <strong>SP</strong>
+        <h6 align="right"><span class="value_characterSP">{characterSP}</span>/<span class="value_characterSPMax">{characterSPMax}</span></h6>
+        <div class="progress" rel="tooltip" title="{characterSPPercent}%">
+          <div class="bar progress_characterSPPercent" style="width: {characterSPPercent}%;"></div>
+        </div>
+      </div>
+
+      <div class="span8">
+        <div class="tabbable">
+          <ul class="nav nav-tabs">
+            <li class="active"><a href="#exp" data-toggle="tab" rel="tooltip" title="Geral Overview">Experience</a></li>
+            <li><a href="#monsters" data-toggle="tab" rel="tooltip" title="Monster Killed Until Now">Monsters</a></li>
+            <li><a href="#itens" data-toggle="tab" rel="tooltip" title="Report items of earned and spent">items</a></li>
+            <li class="pull-right"><a onClick="send_command_reset()" rel="tooltip" title="Reset statistics!"><i class="icon-repeat"></i><i> Reset</a></i></li>
+          </ul>
+
+          <div class="tab-content">
+            <div class="tab-pane active" id="exp">
+			<i class="icon-time"></i> Bot Time: <span class="value_bottingTime">{bottingTime}</span><br/>
+			<i class="icon-exclamation-sign"></i> Died: <span class="value_deathCount">{deathCount}</span><br/>
+			<i class="icon-time"></i> Disconnected: <span class="value_disconnectCount">{disconnectCount}</span><br/>
+			<br/>
+			<i class="icon-ok-circle"></i> Base Exp Gained: <span class="value_totalBaseExp">{totalBaseExp}</span> 
+			(<span class="value_perHourBaseExp">{perHourBaseExp}</span> per hour)<br/>
+			<i class="icon-ok-circle"></i> Job Exp Gained: <span class="value_totalJobExp">{totalJobExp}</span> 
+			(<span class="value_perHourJobExp">{perHourJobExp}</span> per hour)<br/>
+			<br/>
+			<i class="icon-circle-arrow-up"></i> Time for Base UP: <span class="value_levelupBaseEstimation">{levelupBaseEstimation}</span><br/>
+			<i class="icon-circle-arrow-up"></i> Time for Job UP: <span class="value_levelupJobEstimation">{levelupJobEstimation}</span><br/>
+			<br/>
+			<i class="icon-briefcase"></i> zeny made: <span class="value_zenyMade">{zenyMade}</span>z
+
+            </div>
+
+            <div class="tab-pane" id="monsters">
+              <table class="table table-hover">
+                <tbody>
+                  <tr><!-- {startLoop} -->
+                    <td><img src="https://static.divine-pride.net/images/mobs/png/{reportMonsterID}.png"></td>
+                    <td>{reportMonsterCount}</td>
+                    <td>{reportMonsterName}</td>
+                  </tr><!-- {endLoop} -->
+                </tbody>
+              </table>
+            </div>
+
+            <div class="tab-pane" id="itens">
+              <table class="table table-hover">
+                <tbody>
+                  <tr><!-- {startLoop} -->
+                    <td><img src="https://static.divine-pride.net/images/items/item/{reportItemID}.png"></td>
+                    <td>{reportItemCount}</td>
+                    <td>{reportItemName}</td>
+                  </tr><!-- {endLoop} -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div><!--/span-->
+  </div><!--/row-->
+</div><!--/span-->
+
+{{_footer.html}}

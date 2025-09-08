@@ -1,0 +1,96 @@
+automacro EnviarItem {
+inventory "Carta Mosca Caçadora" >= 1
+timeout 3600
+call {
+do rodex open
+do rodex write
+do rodex settarget Um Centavo
+do rodex settitle CartinhaMosca
+do rodex setbody CartinhaMosca
+do rodex add @inventory(Carta Mosca Caçadora) 1
+do rodex send
+do reload macros.txt
+}
+run-once 0
+}
+automacro EnviarItem2 {
+inventory "Carta PecoPeco" >= 1
+timeout 3600
+call {
+do rodex open
+do rodex write
+do rodex settarget Um Centavo
+do rodex settitle CartinhaPeco
+do rodex setbody CartinhaPeco
+do rodex add @inventory(Carta PecoPeco) 1
+do rodex send
+do reload macros.txt
+}
+run-once 0
+}
+automacro EnviarItem3 {
+inventory "Espinho de Cacto" >= 400
+timeout 3600
+call {
+do rodex open
+do rodex write
+do rodex settarget Um Centavo
+do rodex settitle Espinhos
+do rodex setbody Espinhos
+do rodex add @inventory(Espinho de Cacto) 400
+do rodex send
+do reload macros.txt
+}
+run-once 0
+}
+automacro EnviarItem4 {
+inventory "Carta Esqueleto Arqueiro" >= 1
+timeout 3600
+call {
+do rodex open
+do rodex write
+do rodex settarget Um Centavo
+do rodex settitle CartinhaPeco
+do rodex setbody CartinhaPeco
+do rodex add @inventory(Carta Esqueleto Arqueiro) 1
+do rodex send
+do reload macros.txt
+}
+run-once 0
+}
+automacro EnviarItem5 {
+inventory "Asa de Mosca" >= 300
+timeout 3600
+call {
+do rodex open
+do rodex write
+do rodex settarget itsluck
+do rodex settitle Asa de Mosca
+do rodex setbody Asa de Mosca
+do rodex add @inventory(Asa de Mosca) 200
+do rodex send
+do reload macros.txt
+}
+run-once 0
+}
+automacro RodexItems {
+    zeny >= 1020000          # valor de zeny, 2500 é para cada anexo de item, se vc vai enviar 5 anexo de itens então é 12500 aqui.
+    timeout 60
+    call zeny
+}
+macro zeny {
+    $mailTitle = Zeny           # título do rodex
+    $mailBody  = Olá, Chegaram seus zenys.   # corpo do rodex
+    $receiver  = RagnarLoveBook            # nome de quem recebe
+
+    do rodex open
+    do rodex write   $receiver
+    do rodex settarget $receiver
+    do rodex settitle  $mailTitle
+    do rodex setbody   $mailBody
+    do rodex setzeny 1000000             # envio de zeny, mas pode deixar zero
+
+    do rodex send
+    do rodex close
+
+}

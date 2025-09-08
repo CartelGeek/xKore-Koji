@@ -1,0 +1,7 @@
+
+# webBind If you want to forward port for external use, use your lan ip.
+# webBind 192.168.1.100
+# webPort The webPort for each bot must be unique.
+
+webPort 1020
+webMapURL https://www.divine-pride.net/img/map/original/%s
